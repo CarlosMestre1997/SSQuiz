@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+     <link rel="stylesheet" href="style_out.css" />
+    <script src="script.js"></script>
+    <meta charset="UTF-8" />
+    <title>Veggie Quiz</title>
+  </head>
+  <body>
+    <h2>Which veggie are you?</h2>
+
+    <form id="quizForm" action="#">
+      <div class="question active" id="question1">
+        <img src="./assets/morning.gif" alt="vibe" />
+        <p>It’s Saturday morning—what’s your vibe?</p>
+        <input type="radio" id="brunch" name="morning" value="Tomato" />
+        <label for="brunch">Organize brunch with friends</label><br />
+        <input type="radio" id="gym" name="morning" value="Carrot" />
+        <label for="gym">Hit the gym or work on a project</label><br />
+        <input type="radio" id="yoga" name="morning" value="Broccoli" />
+        <label for="yoga">Yoga, meditation, or nature walk</label><br />
+        <input type="radio" id="sleep" name="morning" value="Potato" />
+        <label for="sleep">Sleep in and cook a cozy breakfast</label><br />
+        <button type="button" class="nextBtn">Next</button>
+      </div>
+
+      <div class="question" id="question2">
+        <img src="./assets/problem.gif" alt="problem solve" />
+        <p>How do you usually solve problems?</p>
+        <input type="radio" id="friends" name="problems" value="Tomato" />
+        <label for="friends">Ask friends and brainstorm together</label><br />
+        <input type="radio" id="steps" name="problems" value="Carrot" />
+        <label for="steps">Break it into steps and tackle one by one</label><br />
+        <input type="radio" id="pause" name="problems" value="Broccoli" />
+        <label for="pause">Pause, reflect, and consider all sides</label><br />
+        <input type="radio" id="stick" name="problems" value="Potato" />
+        <label for="stick">Stick with proven, practical solutions</label><br />
+        <button type="button" class="nextBtn">Next</button>
+      </div>
+
+      <div class="question" id="question3">
+        <img src="./assets/vacation.gif" alt="vacation" />
+        <p>Pick a dream vacation:</p>
+        <input type="radio" id="city" name="vacation" value="Tomato" />
+        <label for="city">City trip with friends, full of events</label><br />
+        <input type="radio" id="tour" name="vacation" value="Carrot" />
+        <label for="tour">Structured tour with a clear plan</label><br />
+        <input type="radio" id="retreat" name="vacation" value="Broccoli" />
+        <label for="retreat">Peaceful retreat in the mountains</label><br />
+        <input type="radio" id="cabin" name="vacation" value="Potato" />
+        <label for="cabin">A week in a cozy countryside cabin</label><br />
+        <button type="button" class="nextBtn">Next</button>
+      </div>
+
+      <div class="question" id="question4">
+        <img src="./assets/snack.gif" alt="snacks" />
+        <p>Which snack are you reaching for?</p>
+        <input type="radio" id="salsa" name="snacks" value="Tomato" />
+        <label for="salsa">Salsa and chips at a party</label><br />
+        <input type="radio" id="protein" name="snacks" value="Carrot" />
+        <label for="protein">Protein bar or smoothie</label><br />
+        <input type="radio" id="trail" name="snacks" value="Broccoli" />
+        <label for="trail">Green juice or trail mix</label><br />
+        <input type="radio" id="fries" name="snacks" value="Potato" />
+        <label for="fries">Mashed potatoes or fries</label><br /><br />
+        <button type="submit">See my results</button>
+      </div>
+    </form>
+
+    <div id="quizResult"></div>
+    <div id="resultImageContainer"></div>
+
+  </body>
+</html>
